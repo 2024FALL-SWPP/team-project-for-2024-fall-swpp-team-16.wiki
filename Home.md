@@ -8,9 +8,9 @@
 
 회의록 : [Meeting](https://www.notion.so/11eb1439ab0780978827c703bdcad89b?pvs=21)
 
-보고서 및 발표자료 : [Submissions](https://www.notion.so/11eb1439ab07801d8475cb97dc1bcee7?pvs=21) 
-
 개발 관련 정보 : [Engineering Wiki](https://www.notion.so/11eb1439ab07802ab9c3fbe21f891065?pvs=21)  
+
+개발계획서 : [📄](개발계획서)
 
 ---
 
