@@ -6,7 +6,7 @@
 
 ### Docs
 
-회의록 : [Meeting](https://www.notion.so/11eb1439ab0780978827c703bdcad89b?pvs=21)
+회의록 : [Meetings](Meetings)
 
 개발 관련 정보 : [Engineering Wiki](https://www.notion.so/11eb1439ab07802ab9c3fbe21f891065?pvs=21)  
 
